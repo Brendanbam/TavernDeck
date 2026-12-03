@@ -364,16 +364,18 @@ class CardRepository(private val context: Context) {
     }
 
     fun exportCollectionCsv(): String {
-        val sb = StringBuilder("Class,Cost,Card,Copies,Version,New
-")
+        val sb = StringBuilder("Class,Cost,Card,Copies,Version,New\n")
         for (e in _collection.value) {
             if (e.copies <= 0) continue
             val clsName = HsClass.fromCode(e.cls).displayName
             val ver = if (e.version == CardVersion.NORMAL) "" else e.version.label
             val newFlag = if (e.isNew) "New" else ""
-            val safeName = if (e.name.contains(",")) ""${e.name.replace(""", """")}"" else e.name
-            sb.append("$clsName,${e.cost},$safeName,${e.copies},$ver,$newFlag
-")
+            val safeName = if (e.name.any { it in ",\"\r\n" }) {
+                "\"${e.name.replace("\"", "\"\"")}\""
+            } else {
+                e.name
+            }
+            sb.appendLine("$clsName,${e.cost},$safeName,${e.copies},$ver,$newFlag")
         }
         return sb.toString()
     }

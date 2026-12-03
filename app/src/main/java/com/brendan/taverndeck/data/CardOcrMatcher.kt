@@ -122,7 +122,7 @@ class CardOcrMatcher(allCards: List<CardInfo>) {
     )
 
     private fun normalize(s: String): String =
-        s.lowercase().replace(Regex("[^a-z0-9 ]"), "").replace(Regex("\s+"), " ").trim()
+        s.lowercase().replace(Regex("[^a-z0-9 ]"), "").replace(Regex("\\s+"), " ").trim()
 
     private fun levenshtein(a: String, b: String, limit: Int): Int {
         val m = a.length
