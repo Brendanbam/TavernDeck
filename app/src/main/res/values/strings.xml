@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TavernDeck</string>
+    <string name="accessibility_service_label">TavernDeck Hearthstone Scanner</string>
+    <string name="accessibility_service_description">Detects when Hearthstone is open to show the floating deck tracker and performs on-device ML Kit OCR when you scan your Hearthstone collection. Screenshots never leave your device.</string>
+</resources>

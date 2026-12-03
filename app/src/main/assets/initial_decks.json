@@ -1,0 +1,23 @@
+[
+  {
+    "id": "deck_murloc_paladin",
+    "name": "Murloc Quest Paladin",
+    "cls": "PA",
+    "format": "Standard",
+    "code": "AAECAZ8FAt2UB4qdBw6cnwS1nwTrnwTunwSioASroATJoAS6tATu0wS0nga1ngbUngahlwfQ6gcA"
+  },
+  {
+    "id": "deck_tempo_dh",
+    "name": "Tempo Illidari Demon Hunter",
+    "cls": "DH",
+    "format": "Wild",
+    "code": "AAEBAea5AwSongbB/gbe/wb+gwcNh7oDvbsD17sDmb0DusYDx8YD1cgD98gD8+MDgIUEof0GwP4GobEHAA=="
+  },
+  {
+    "id": "deck_thief_rogue",
+    "name": "Thief & Casino Rogue",
+    "cls": "RO",
+    "format": "Wild",
+    "code": "AAEBAaIHBsm/AsygBd/+BseuB4PVB7zyBwzf3QORnwT3nwTuoATM/ga7lwfongeaswe0wQfCwQeN2gfu4wcA"
+  }
+]
